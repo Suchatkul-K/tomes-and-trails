@@ -1,0 +1,21 @@
+# OS clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# Backups from local trim/migration
+*.bak
+*.predup.bak
+
+# Local-only experiments
+.tmp-*/
+scratch/
+
+# Node (if any future tooling lands)
+node_modules/
